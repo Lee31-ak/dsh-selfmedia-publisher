@@ -1,0 +1,9 @@
+# dsh-selfmedia-publisher bundle patch.
+# Inserts the selfmedia-publisher plugin row into a DSH profile's plugin tree.
+# `name` is the package name the cordis loader imports; it MUST equal the
+# package.json name.
+
+- insert:
+    - id: selfmedia-publisher
+      name: '@lee31-ak/dsh-selfmedia-publisher'
+      config: {}

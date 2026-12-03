@@ -1,0 +1,27 @@
+{
+  "name": "@lee31-ak/dsh-selfmedia-publisher",
+  "version": "1.0.0",
+  "description": "Self-media one-click publishing pipeline for DeepSeek Harness: turn a copywriting template plus images into platform-ready posts and publish to Xiaohongshu, Douyin, Weibo, and WeChat Official Accounts.",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "skills",
+    "assets"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
