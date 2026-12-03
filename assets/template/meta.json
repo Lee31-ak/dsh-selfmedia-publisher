@@ -1,0 +1,13 @@
+{
+  "title": "可选：覆盖 title.txt 的标题",
+  "digest": "可选：公众号摘要（默认取正文前 100 字）",
+  "cover": "cover.jpg",
+  "tags": ["话题一", "话题二"],
+  "platforms": {
+    "xiaohongshu": {"title": "可选：该平台专属标题", "body": "可选：该平台专属正文"},
+    "douyin": {},
+    "weibo": {},
+    "wechat_mp": {}
+  },
+  "skip": []
+}
