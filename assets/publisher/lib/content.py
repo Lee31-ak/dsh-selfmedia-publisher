@@ -149,7 +149,7 @@ def _md_to_html(md: str) -> str:
     if not md.strip():
         return ""
     text = re.sub(r"!\[([^\]]*)\]\([^)]+\)", r"【图：\1】", md)      # 图片占位（图片走上传接口）
-    text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)          # 链接保留文字
+    text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r"\1", text)          # 链接保留文字
     html = markdown.markdown(text, extensions=["tables", "fenced_code"])
     for pat, rep in _STYLE_MAP:
         html = pat.sub(rep, html)
