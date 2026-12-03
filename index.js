@@ -29,7 +29,7 @@ function renderSkill() {
     return null
   }
   return content
-    .replace(/^\uFEFF?---[\s\S]*?---\s*/u, '') // strip optional YAML frontmatter
+    .replace(/^﻿?---[\s\S]*?---\s*/u, '') // strip optional YAML frontmatter
     .replaceAll('{{PLUGIN_DIR}}', PLUGIN_DIR)
 }
 
