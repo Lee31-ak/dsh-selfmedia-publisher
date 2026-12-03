@@ -1,0 +1,11 @@
+{
+  "chrome_channel": "chrome",
+  "headless": true,
+  "timeout_ms": 20000,
+  "platforms": {
+    "xiaohongshu": {"enabled": true},
+    "douyin": {"enabled": true},
+    "weibo": {"enabled": true, "include_title": false},
+    "wechat_mp": {"enabled": true, "mode": "publish"}
+  }
+}
